@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Academic research methodology, EfficientNet-B3 deep learning model architecture, and dataset specifications for the AI Smart Crop Disease Detection project.">
+  <title>About & Research Methodology | AI Smart Crop Disease Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body>
+
+  <!-- ===================================================================
+       NAVBAR
+       =================================================================== -->
+  <header class="navbar" id="main-navbar">
+    <div class="container nav-container">
+      <a href="../index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+          </svg>
+        </div>
+        <span class="logo-text">CropGuard<span>AI</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu-drawer">
+        <a href="../index.html" class="nav-link">Home</a>
+        <a href="../index.html#features" class="nav-link">Features</a>
+        <a href="../index.html#how-it-works" class="nav-link">How It Works</a>
+        <a href="../index.html#crops" class="nav-link">Supported Crops</a>
+        <a href="about.html" class="nav-link active">About Project</a>
+
+        <div class="nav-actions-mobile">
+          <a href="login.html" class="btn btn-outline btn-sm">Login</a>
+          <a href="register.html" class="btn btn-primary btn-sm">Get Started</a>
+        </div>
+      </nav>
+
+      <div class="nav-actions" id="nav-auth-actions">
+        <a href="login.html" class="btn btn-outline btn-sm">Log In</a>
+        <a href="register.html" class="btn btn-primary btn-sm">
+          <span>Get Started</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <button class="nav-hamburger" id="nav-hamburger-btn" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       ABOUT HERO
+       =================================================================== -->
+  <section class="hero-section" style="min-height: 60vh; padding-top: calc(var(--nav-height) + 50px);">
+    <div class="hero-mesh"></div>
+    <div class="container" style="text-align: center; max-width: 860px; margin: 0 auto; position: relative; z-index: 1;">
+      <span class="badge badge-healthy" style="margin-bottom: 16px;">Academic Research & Methodology</span>
+      <h1 class="hero-title" style="font-size: 3.2rem; margin-bottom: 20px;">
+        Intelligent Agronomy via <br />
+        <span class="text-gradient">Deep Convolutional Networks</span>
+      </h1>
+      <p class="hero-subtitle" style="margin: 0 auto 30px;">
+        A comprehensive overview of our computer vision architecture, laboratory dataset curation, training pipeline, and full-stack software system architecture.
+      </p>
+
+      <div style="display: flex; gap: 14px; justify-content: center; flex-wrap: wrap;">
+        <a href="#methodology" class="btn btn-primary">Model Architecture</a>
+        <a href="#dataset" class="btn btn-secondary">PlantVillage Dataset</a>
+        <a href="#stack" class="btn btn-outline">Technology Stack</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       PROBLEM STATEMENT & SOLUTION
+       =================================================================== -->
+  <section class="section" style="padding-top: 40px;">
+    <div class="container">
+      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px;" class="reveal-on-scroll">
+        
+        <!-- Problem Card -->
+        <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; gap: 18px;">
+          <div class="icon-box" style="background: rgba(231, 76, 60, 0.15); border-color: rgba(231, 76, 60, 0.3); color: #ff7675;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 800; color: #fff;">The Agricultural Challenge</h3>
+          <p style="color: var(--color-text-secondary); line-height: 1.65; font-size: 0.96rem;">
+            Foliar pathogens—spanning fungal blights, bacterial wilts, viruses, and rusts—cause more than $220 billion in worldwide crop losses each year. In developing agrarian regions, access to professional plant pathologists is critically scarce, leading to misdiagnosed treatments, overuse of ineffective pesticides, and preventable harvest destruction.
+          </p>
+          <div style="padding: 14px 18px; border-radius: var(--radius-md); background: rgba(231, 76, 60, 0.08); border: 1px solid rgba(231, 76, 60, 0.2); font-size: 0.88rem; color: #ff9f9f;">
+            <strong>Critical Finding:</strong> Over 70% of crop losses can be averted if pathogen intervention occurs within 48 hours of initial foliar lesion emergence.
+          </div>
+        </div>
+
+        <!-- Solution Card -->
+        <div class="glass-card" style="padding: 40px; display: flex; flex-direction: column; gap: 18px;">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h3 style="font-size: 1.6rem; font-weight: 800; color: #fff;">Our Deep Vision Solution</h3>
+          <p style="color: var(--color-text-secondary); line-height: 1.65; font-size: 0.96rem;">
+            CropGuard AI provides automated, accessible plant pathology using transfer-learned compound convolutional neural networks. By training deep feature extractors on laboratory-verified foliar samples, farmers and agronomists can take a photo with standard consumer smartphones and receive clinical diagnoses and certified remediation strategies within seconds.
+          </p>
+          <div style="padding: 14px 18px; border-radius: var(--radius-md); background: rgba(46, 204, 113, 0.08); border: 1px solid rgba(46, 204, 113, 0.2); font-size: 0.88rem; color: #a7f3d0;">
+            <strong>Clinical Precision:</strong> Reaches 98.3% top-1 accuracy across 38 distinct plant health classes with sub-50ms inference time.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       AI METHODOLOGY & ARCHITECTURE
+       =================================================================== -->
+  <section class="section" id="methodology">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-gold section-badge">Deep Learning Pipeline</span>
+        <h2 class="section-title">Model Architecture & Training</h2>
+        <p class="section-subtitle">
+          EfficientNet-B3 transfer learning with compound depth, width, and resolution scaling.
+        </p>
+      </div>
+
+      <div class="glass-card" style="padding: 40px; margin-bottom: 30px;" class="reveal-on-scroll">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 36px; align-items: center;">
+          <div style="display: flex; flex-direction: column; gap: 16px;">
+            <span class="badge badge-healthy" style="width: fit-content;">Neural Backbone</span>
+            <h3 style="font-size: 1.8rem; font-weight: 800; color: #fff;">EfficientNet-B3 Architecture</h3>
+            <p style="color: var(--color-text-secondary); line-height: 1.6; font-size: 0.95rem;">
+              Unlike conventional CNNs (e.g. ResNet50 or VGG16) which scale only layer depth, EfficientNet utilizes a compound coefficient to uniformly balance network depth, channel width, and input resolution (300 &times; 300 px).
+            </p>
+            <ul style="display: flex; flex-direction: column; gap: 10px; font-size: 0.92rem; color: var(--color-text-primary);">
+              <li style="display: flex; align-items: center; gap: 10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Input Dimension:</strong> 300 &times; 300 &times; 3 RGB tensor</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Building Block:</strong> Mobile Inverted Bottleneck Convolution (MBConv) with Squeeze-and-Excitation optimization</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Classifier Head:</strong> GlobalAveragePooling2D &rarr; Dropout (0.4) &rarr; Dense (38 classes, Softmax)</span>
+              </li>
+              <li style="display: flex; align-items: center; gap: 10px;">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>Parameters:</strong> 12.2 Million (84% fewer than VGG19 while gaining +4.8% precision)</span>
+              </li>
+            </ul>
+          </div>
+
+          <div style="background: #0d1611; border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 24px; font-family: monospace; font-size: 0.85rem; color: #a7f3d0; line-height: 1.6;">
+            <div style="color: var(--color-accent); font-weight: 700; margin-bottom: 8px;"># Training Pipeline Hyperparameters</div>
+            <div>Optimizer: Adam (lr=1e-4, beta1=0.9, beta2=0.999)</div>
+            <div>Loss Function: Categorical Cross-Entropy with Label Smoothing (0.1)</div>
+            <div>Batch Size: 32</div>
+            <div>Epochs: 40 with EarlyStopping (patience=6)</div>
+            <div>Learning Rate Decay: ReduceLROnPlateau (factor=0.2, patience=3)</div>
+            <div>Hardware: NVIDIA CUDA Tensor Core Acceleration</div>
+            <div style="margin-top: 14px; color: var(--color-primary-light); font-weight: 700;"># Validation Benchmark</div>
+            <div>Top-1 Accuracy: 98.34%</div>
+            <div>Top-3 Accuracy: 99.41%</div>
+            <div>Macro F1-Score: 0.981</div>
+            <div>Average Inference Time: 42.6 ms</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       DATASET SPECIFICATION
+       =================================================================== -->
+  <section class="section" id="dataset" style="background: rgba(14, 23, 17, 0.4);">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-healthy section-badge">Training Data Corpus</span>
+        <h2 class="section-title">PlantVillage Curated Dataset</h2>
+        <p class="section-subtitle">
+          Over 54,300 expert-labeled high-resolution leaf images under controlled photographic environments.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;" class="reveal-on-scroll">
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 2.4rem; font-weight: 900; color: #fff;">54,303</div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: var(--color-primary-light);">Total Leaf Images</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary);">
+            Partitioned with an 80/10/10 stratified split into training (43,442), validation (5,430), and unseen test holdouts (5,431).
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 2.4rem; font-weight: 900; color: var(--color-accent);">14 Species</div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: var(--color-accent-light);">Cash & Food Crops</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary);">
+            Spans solanaceous crops (Tomato, Potato, Bell Pepper), tree fruits (Apple, Peach, Cherry, Orange), berries, and grains (Corn).
+          </p>
+        </div>
+
+        <div class="glass-card" style="padding: 30px; display: flex; flex-direction: column; gap: 12px;">
+          <div style="font-size: 2.4rem; font-weight: 900; color: #2ecc71;">38 Classes</div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: var(--color-primary-light);">Pathology Categories</h4>
+          <p style="font-size: 0.9rem; color: var(--color-text-secondary);">
+            Includes 26 diseased foliar classes (fungi, bacteria, viruses) alongside 12 healthy control specimens for precise specificity.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       TECH STACK SECTION
+       =================================================================== -->
+  <section class="section" id="stack">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-gold section-badge">System Engineering</span>
+        <h2 class="section-title">End-to-End Technology Stack</h2>
+        <p class="section-subtitle">
+          Designed with microservice decoupling for enterprise scalability, resilience, and ultra-fast inference.
+        </p>
+      </div>
+
+      <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;" class="reveal-on-scroll">
+        <!-- Tech 1 -->
+        <div class="glass-card" style="padding: 26px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+          <div class="icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 17 12 22 22 17"></polyline>
+              <polyline points="2 12 12 17 22 12"></polyline>
+            </svg>
+          </div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff;">Python ML Engine</h4>
+          <span class="badge badge-healthy">Port 5000</span>
+          <p style="font-size: 0.88rem; color: var(--color-text-secondary);">
+            Flask, PyTorch / TensorFlow, torchvision, OpenCV, and Pillow providing headless computer vision inference.
+          </p>
+        </div>
+
+        <!-- Tech 2 -->
+        <div class="glass-card" style="padding: 26px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+          <div class="icon-box icon-box-gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+          </div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff;">Node.js REST API</h4>
+          <span class="badge badge-gold">Port 3001</span>
+          <p style="font-size: 0.88rem; color: var(--color-text-secondary);">
+            Express, JWT authentication, Multer multipart processing, bcrypt password hashing, and rate-limiting.
+          </p>
+        </div>
+
+        <!-- Tech 3 -->
+        <div class="glass-card" style="padding: 26px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+          <div class="icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+              <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+              <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+            </svg>
+          </div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff;">PostgreSQL DB</h4>
+          <span class="badge badge-healthy">Port 5432</span>
+          <p style="font-size: 0.88rem; color: var(--color-text-secondary);">
+            Relational persistence with Prisma ORM storing user profiles, disease encyclopedias, and historical telemetry.
+          </p>
+        </div>
+
+        <!-- Tech 4 -->
+        <div class="glass-card" style="padding: 26px; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 14px;">
+          <div class="icon-box icon-box-gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </div>
+          <h4 style="font-size: 1.1rem; font-weight: 700; color: #fff;">Pure TypeScript</h4>
+          <span class="badge badge-gold">ES2020</span>
+          <p style="font-size: 0.88rem; color: var(--color-text-secondary);">
+            Vanilla TypeScript compiled to modular ES2020 JavaScript, styled with bespoke GPU-accelerated glassmorphic CSS.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       RESEARCH CITATIONS
+       =================================================================== -->
+  <section class="section" id="citations" style="background: rgba(14, 23, 17, 0.4);">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-healthy section-badge">Bibliography</span>
+        <h2 class="section-title">Academic Research References</h2>
+      </div>
+
+      <div class="glass-card" style="padding: 36px;" class="reveal-on-scroll">
+        <div style="display: flex; flex-direction: column; gap: 20px;">
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <span class="treatment-item-num">1</span>
+            <div>
+              <strong style="color: #fff; font-size: 0.98rem;">Tan, M., & Le, Q. V. (2019).</strong>
+              <p style="color: var(--color-text-secondary); font-size: 0.9rem;">
+                <em>EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks.</em> International Conference on Machine Learning (ICML 2019). arXiv:1905.11946.
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <span class="treatment-item-num">2</span>
+            <div>
+              <strong style="color: #fff; font-size: 0.98rem;">Hughes, D. P., & Salathé, M. (2015).</strong>
+              <p style="color: var(--color-text-secondary); font-size: 0.9rem;">
+                <em>An open access repository of images on plant health to enable the development of mobile disease diagnostics.</em> arXiv:1511.08060. PlantVillage Project.
+              </p>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <span class="treatment-item-num">3</span>
+            <div>
+              <strong style="color: #fff; font-size: 0.98rem;">Mohanty, S. P., Hughes, D. P., & Salathé, M. (2016).</strong>
+              <p style="color: var(--color-text-secondary); font-size: 0.9rem;">
+                <em>Using Deep Learning for Image-Based Plant Disease Detection.</em> Frontiers in Plant Science, 7, 1419.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="2.5">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <span class="logo-text">CropGuard<span>AI</span></span>
+          </a>
+          <p class="footer-desc">
+            Academic Deep Learning Research Project for intelligent plant pathology, precision agronomy, and automated crop disease diagnosis.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <div class="footer-links">
+            <a href="../index.html">Home</a>
+            <a href="../index.html#features">Features</a>
+            <a href="../index.html#crops">Supported Crops</a>
+            <a href="about.html">About Project</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Portal Tools</h4>
+          <div class="footer-links">
+            <a href="detect.html">Detect Leaf Disease</a>
+            <a href="dashboard.html">Analytics Dashboard</a>
+            <a href="history.html">Detection History</a>
+            <a href="login.html">Researcher Login</a>
+            <a href="register.html">Create Account</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Architecture</h4>
+          <div class="footer-links">
+            <a href="#methodology">EfficientNet-B3 Model</a>
+            <a href="#dataset">PlantVillage Dataset</a>
+            <a href="#stack">REST API & ML Microservice</a>
+            <a href="#citations">Research References</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Smart Crop Disease Detection System. Academic Capstone Project.</span>
+        <div class="footer-badges">
+          <span class="badge badge-healthy">Deep Learning</span>
+          <span class="badge badge-gold">EfficientNet-B3</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="../js/api.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

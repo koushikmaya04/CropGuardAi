@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-powered crop disease detection using deep learning. Upload a leaf image and get instant disease diagnosis with treatment recommendations.">
+  <title>AI Smart Crop Disease Detection | Protect Your Harvest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <!-- ===================================================================
+       NAVBAR
+       =================================================================== -->
+  <header class="navbar" id="main-navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" id="nav-logo">
+        <div class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+            <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+          </svg>
+        </div>
+        <span class="logo-text">CropGuard<span>AI</span></span>
+      </a>
+
+      <!-- Desktop & Mobile Nav Menu -->
+      <nav class="nav-menu" id="nav-menu-drawer">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How It Works</a>
+        <a href="#crops" class="nav-link">Supported Crops</a>
+        <a href="pages/about.html" class="nav-link">About Project</a>
+
+        <!-- Mobile Drawer Action Buttons -->
+        <div class="nav-actions-mobile">
+          <a href="pages/login.html" class="btn btn-outline btn-sm">Login</a>
+          <a href="pages/register.html" class="btn btn-primary btn-sm">Get Started</a>
+        </div>
+      </nav>
+
+      <!-- Desktop Auth Actions (dynamically populated if logged in) -->
+      <div class="nav-actions" id="nav-auth-actions">
+        <a href="pages/login.html" class="btn btn-outline btn-sm" id="nav-login-btn">Log In</a>
+        <a href="pages/register.html" class="btn btn-primary btn-sm" id="nav-register-btn">
+          <span>Get Started</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <line x1="5" y1="12" x2="19" y2="12"></line>
+            <polyline points="12 5 19 12 12 19"></polyline>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Hamburger Menu Toggle Button -->
+      <button class="nav-hamburger" id="nav-hamburger-btn" aria-label="Toggle navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===================================================================
+       HERO SECTION
+       =================================================================== -->
+  <section class="hero-section" id="hero">
+    <div class="hero-mesh"></div>
+    <div class="container hero-grid">
+      
+      <!-- Left Hero Content -->
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="dot"></span>
+          <span>Next-Gen Agricultural Computer Vision</span>
+        </div>
+
+        <h1 class="hero-title">
+          Detect Crop Disease <br />
+          <span class="text-gradient">Instantly with AI</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Empower your harvest with deep learning plant pathology. Upload a leaf photo to diagnose 38 pathogens across 14 vital crops in under 50ms with 98.3% clinical accuracy and comprehensive organic treatment protocols.
+        </p>
+
+        <div class="hero-cta-group">
+          <a href="pages/detect.html" class="btn btn-primary btn-lg" id="hero-cta-detect">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+              <circle cx="12" cy="13" r="4"></circle>
+            </svg>
+            <span>Scan Leaf Now</span>
+          </a>
+
+          <a href="pages/about.html" class="btn btn-secondary btn-lg" id="hero-cta-about">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="16" x2="12" y2="12"></line>
+              <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            </svg>
+            <span>AI Methodology</span>
+          </a>
+        </div>
+
+        <!-- Hero Stats Row -->
+        <div class="hero-stats-row">
+          <div class="hero-stat-item">
+            <span class="hero-stat-val text-gradient-emerald">98.3%</span>
+            <span class="hero-stat-lbl">Validation Accuracy</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-val text-gradient-gold">38</span>
+            <span class="hero-stat-lbl">Pathogen Classes</span>
+          </div>
+          <div class="hero-stat-item">
+            <span class="hero-stat-val">&lt; 50ms</span>
+            <span class="hero-stat-lbl">Inference Latency</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Hero Visual / Interactive Holographic Card -->
+      <div class="hero-visual">
+        <div class="hero-card-preview">
+          
+          <!-- Floating Badge Top Right -->
+          <div class="floating-badge-1">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <span>98.3% Precision</span>
+          </div>
+
+          <!-- Leaf Image Container with Laser Scan -->
+          <div class="hero-image-wrap">
+            <div class="scan-laser"></div>
+            <!-- Leaf SVG Artwork -->
+            <svg width="160" height="160" viewBox="0 0 24 24" fill="none" stroke="#2ecc71" stroke-width="1.2">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" fill="rgba(46, 204, 113, 0.15)"></path>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" stroke="#f39c12" stroke-width="1.8"></path>
+              <line x1="8" y1="13" x2="11" y2="10" stroke="#2ecc71" stroke-width="1.2"></line>
+              <line x1="11" y1="17" x2="15" y2="13" stroke="#2ecc71" stroke-width="1.2"></line>
+              <line x1="14" y1="9" x2="17" y2="6" stroke="#2ecc71" stroke-width="1.2"></line>
+            </svg>
+          </div>
+
+          <!-- Floating Badge Bottom Left -->
+          <div class="floating-badge-2">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+            <span>Tomato: Early Blight (98.4%)</span>
+          </div>
+
+          <div style="margin-top: 20px; display: flex; justify-content: space-between; align-items: center;">
+            <div>
+              <div style="font-size: 0.82rem; color: var(--color-text-secondary); text-transform: uppercase; font-weight: 700; letter-spacing: 0.05em;">Target Diagnosis</div>
+              <div style="font-size: 1.15rem; font-weight: 700; color: #fff;">Solanum Lycopersicum</div>
+            </div>
+            <span class="badge badge-warning">Treatment Ready</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FEATURES SECTION
+       =================================================================== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-healthy section-badge">Core Capabilities</span>
+        <h2 class="section-title">Built for Precision Agronomy</h2>
+        <p class="section-subtitle">
+          Our deep learning framework leverages advanced neural feature extractors to detect microscopic fungal, bacterial, and viral foliar symptoms before crop yield loss occurs.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <!-- Card 1 -->
+        <div class="glass-card feature-card reveal-on-scroll">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+              <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+              <line x1="6" y1="6" x2="6.01" y2="6"></line>
+              <line x1="6" y1="18" x2="6.01" y2="18"></line>
+            </svg>
+          </div>
+          <h3 class="feature-title">Deep Convolutional Network</h3>
+          <p class="feature-desc">
+            Powered by a fine-tuned EfficientNet architecture with compound scaling, achieving state-of-the-art feature representation across 54,300+ annotated leaf specimens.
+          </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="glass-card feature-card reveal-on-scroll">
+          <div class="icon-box icon-box-gold">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+            </svg>
+          </div>
+          <h3 class="feature-title">Real-Time Sub-50ms Inference</h3>
+          <p class="feature-desc">
+            Optimized model weights enable instant diagnosis directly in the field. Evaluate plant health within milliseconds with detailed top-k probability metrics.
+          </p>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="glass-card feature-card reveal-on-scroll">
+          <div class="icon-box">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Curated Agronomic Solutions</h3>
+          <p class="feature-desc">
+            Every diagnosis provides instant pathology explanations, organic fungicide options, cultural practices, and step-by-step disease containment routines.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       HOW IT WORKS SECTION
+       =================================================================== -->
+  <section class="section" id="how-it-works" style="background: rgba(14, 23, 17, 0.4);">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-gold section-badge">4-Step Workflow</span>
+        <h2 class="section-title">How CropGuard AI Works</h2>
+        <p class="section-subtitle">
+          From a raw mobile snapshot to a complete agronomic treatment plan in seconds.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <!-- Step 1 -->
+        <div class="glass-card step-card reveal-on-scroll">
+          <span class="step-number">01</span>
+          <div class="icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="17 8 12 3 7 8"></polyline>
+              <line x1="12" y1="3" x2="12" y2="15"></line>
+            </svg>
+          </div>
+          <h4 class="step-title">Upload Leaf Image</h4>
+          <p class="step-desc">
+            Upload or drag-and-drop a clear image of an affected or healthy crop leaf via mobile or desktop.
+          </p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="glass-card step-card reveal-on-scroll">
+          <span class="step-number">02</span>
+          <div class="icon-box icon-box-gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </div>
+          <h4 class="step-title">Neural Extraction</h4>
+          <p class="step-desc">
+            The image is normalized, passed through multi-layer convolutional convolutions, and classified across 38 pathogen categories.
+          </p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="glass-card step-card reveal-on-scroll">
+          <span class="step-number">03</span>
+          <div class="icon-box">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+          </div>
+          <h4 class="step-title">Instant Diagnosis</h4>
+          <p class="step-desc">
+            Receive the crop species, disease taxonomy, and percentage confidence distribution within a fraction of a second.
+          </p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="glass-card step-card reveal-on-scroll">
+          <span class="step-number">04</span>
+          <div class="icon-box icon-box-gold">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </div>
+          <h4 class="step-title">Remediation Guide</h4>
+          <p class="step-desc">
+            Access verified organic and chemical treatments, pruning directions, and soil sanitation strategies to protect your yield.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       SUPPORTED CROPS SECTION
+       =================================================================== -->
+  <section class="section" id="crops">
+    <div class="container">
+      <div class="section-header reveal-on-scroll">
+        <span class="badge badge-healthy section-badge">Trained Crop Species</span>
+        <h2 class="section-title">14 Agricultural Staple Crops</h2>
+        <p class="section-subtitle">
+          Trained on over 38 specific pathological conditions affecting global food and cash crops.
+        </p>
+      </div>
+
+      <div class="crops-chips-grid reveal-on-scroll">
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍎</span>
+          <span>Apple (4 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍅</span>
+          <span>Tomato (10 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🥔</span>
+          <span>Potato (3 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🌽</span>
+          <span>Corn / Maize (4 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍇</span>
+          <span>Grape (4 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🫑</span>
+          <span>Bell Pepper (2 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍓</span>
+          <span>Strawberry (2 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍑</span>
+          <span>Peach (2 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🫐</span>
+          <span>Blueberry (1 Class)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍒</span>
+          <span>Cherry (2 Classes)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🍊</span>
+          <span>Orange (1 Class)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🌱</span>
+          <span>Soybean (1 Class)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🌿</span>
+          <span>Raspberry (1 Class)</span>
+        </div>
+        <div class="crop-chip">
+          <span class="crop-chip-icon">🎃</span>
+          <span>Squash (1 Class)</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       STATS SECTION (BIG NUMBERS)
+       =================================================================== -->
+  <section class="section" style="padding-top: 20px;">
+    <div class="container">
+      <div class="stats-card-container reveal-on-scroll">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <span class="stat-number text-gradient-emerald">54,303+</span>
+            <span class="stat-label">Expert-Labeled Leaf Images</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number text-gradient-gold">38</span>
+            <span class="stat-label">Recognized Disease Categories</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number text-gradient-emerald">98.3%</span>
+            <span class="stat-label">Validation Set Precision</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">&lt; 50ms</span>
+            <span class="stat-label">Mean Diagnostic Latency</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       CALL TO ACTION BANNER
+       =================================================================== -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-card reveal-on-scroll">
+        <div class="cta-content">
+          <span class="badge badge-gold" style="width: fit-content;">Ready to Diagnose?</span>
+          <h2 class="cta-title">Protect Your Harvest with Intelligent Vision</h2>
+          <p class="cta-desc">
+            Early detection prevents up to 40% of seasonal yield losses. Try our instant leaf scanner with no installation required.
+          </p>
+        </div>
+        <div style="z-index: 1;">
+          <a href="pages/detect.html" class="btn btn-gold btn-lg">
+            <span>Launch Leaf Scanner</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================
+       FOOTER
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <div class="logo-icon">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="2.5">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+              </svg>
+            </div>
+            <span class="logo-text">CropGuard<span>AI</span></span>
+          </a>
+          <p class="footer-desc">
+            Academic Deep Learning Research Project for intelligent plant pathology, precision agronomy, and automated crop disease diagnosis.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="#features">Features</a>
+            <a href="#how-it-works">How It Works</a>
+            <a href="#crops">Supported Crops</a>
+            <a href="pages/about.html">About Project</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Portal Tools</h4>
+          <div class="footer-links">
+            <a href="pages/detect.html">Detect Leaf Disease</a>
+            <a href="pages/dashboard.html">Analytics Dashboard</a>
+            <a href="pages/history.html">Detection History</a>
+            <a href="pages/login.html">Researcher Login</a>
+            <a href="pages/register.html">Create Account</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-col-title">Architecture</h4>
+          <div class="footer-links">
+            <a href="pages/about.html#architecture">EfficientNet-B3 Model</a>
+            <a href="pages/about.html#dataset">PlantVillage Dataset</a>
+            <a href="pages/about.html#stack">REST API & ML Microservice</a>
+            <a href="pages/about.html#citations">Research References</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 AI Smart Crop Disease Detection System. Academic Capstone Project.</span>
+        <div class="footer-badges">
+          <span class="badge badge-healthy">Deep Learning</span>
+          <span class="badge badge-gold">EfficientNet-B3</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="js/api.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

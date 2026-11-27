@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Create a researcher account on CropGuard AI to access deep learning plant disease diagnostics and management.">
+  <title>Register | AI Smart Crop Disease Detection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/auth.css">
+  <link rel="stylesheet" href="../css/responsive.css">
+</head>
+<body class="auth-page">
+
+  <!-- Ambient Light Orbs -->
+  <div class="auth-mesh"></div>
+  <div class="auth-mesh-2"></div>
+
+  <!-- Return to Home -->
+  <a href="../index.html" class="back-to-home">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+      <line x1="19" y1="12" x2="5" y2="12"></line>
+      <polyline points="12 19 5 12 12 5"></polyline>
+    </svg>
+    <span>Home</span>
+  </a>
+
+  <!-- Auth Card -->
+  <main class="auth-card" id="register-card">
+    <div class="auth-header">
+      <div class="auth-logo-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#04140a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"></path>
+          <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"></path>
+        </svg>
+      </div>
+      <h1 class="auth-title">Create Account</h1>
+      <p class="auth-subtitle">Join precision agronomy research & diagnosis</p>
+    </div>
+
+    <!-- Alert Box for Server Errors -->
+    <div class="auth-alert hidden" id="register-form-alert" role="alert"></div>
+
+    <form id="register-form" novalidate>
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="register-name" class="form-label">Full Name</label>
+        <div class="input-wrapper">
+          <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+            <circle cx="12" cy="7" r="4"></circle>
+          </svg>
+          <input
+            type="text"
+            id="register-name"
+            class="form-input"
+            placeholder="Dr. Koushik Roy"
+            required
+            autocomplete="name"
+          />
+        </div>
+        <span class="field-error" id="register-name-error"></span>
+      </div>
+
+      <!-- Email Address -->
+      <div class="form-group">
+        <label for="register-email" class="form-label">Email Address</label>
+        <div class="input-wrapper">
+          <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <input
+            type="email"
+            id="register-email"
+            class="form-input"
+            placeholder="researcher@agri.edu"
+            required
+            autocomplete="email"
+          />
+        </div>
+        <span class="field-error" id="register-email-error"></span>
+      </div>
+
+      <!-- Password -->
+      <div class="form-group">
+        <label for="register-password" class="form-label">Password</label>
+        <div class="input-wrapper">
+          <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <input
+            type="password"
+            id="register-password"
+            class="form-input"
+            placeholder="At least 6 characters"
+            required
+            autocomplete="new-password"
+          />
+          <button type="button" class="password-toggle-btn" data-target="register-password" aria-label="Toggle password visibility">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <span class="field-error" id="register-password-error"></span>
+
+        <!-- Password Strength Bars -->
+        <div class="password-strength-container" id="password-strength-meter">
+          <div class="password-strength-bars">
+            <span class="strength-bar"></span>
+            <span class="strength-bar"></span>
+            <span class="strength-bar"></span>
+          </div>
+          <div class="strength-label">
+            <span id="strength-text">Password strength</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Confirm Password -->
+      <div class="form-group">
+        <label for="register-confirm-password" class="form-label">Confirm Password</label>
+        <div class="input-wrapper">
+          <svg class="input-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+          </svg>
+          <input
+            type="password"
+            id="register-confirm-password"
+            class="form-input"
+            placeholder="Re-enter password"
+            required
+            autocomplete="new-password"
+          />
+          <button type="button" class="password-toggle-btn" data-target="register-confirm-password" aria-label="Toggle password visibility">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
+              <circle cx="12" cy="12" r="3"></circle>
+            </svg>
+          </button>
+        </div>
+        <span class="field-error" id="register-confirm-password-error"></span>
+      </div>
+
+      <!-- Terms of Service Checkbox -->
+      <div class="form-group">
+        <label class="form-checkbox-label" for="register-terms">
+          <input type="checkbox" id="register-terms" class="form-checkbox" required checked />
+          <span>I agree to the Research Usage & Academic Terms</span>
+        </label>
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="btn btn-primary auth-submit-btn" id="register-submit-btn">
+        <span class="btn-text">Create Account</span>
+        <span class="btn-loader">
+          <span class="spinner" style="width: 20px; height: 20px; border-width: 2px;"></span>
+          <span style="margin-left: 8px;">Registering...</span>
+        </span>
+      </button>
+    </form>
+
+    <div class="auth-footer">
+      <span>Already have an account? </span>
+      <a href="login.html">Sign In</a>
+    </div>
+  </main>
+
+  <!-- Scripts -->
+  <script type="module" src="../js/api.js"></script>
+  <script type="module" src="../js/validation.js"></script>
+  <script type="module" src="../js/auth.js"></script>
+  <script type="module" src="../js/main.js"></script>
+</body>
+</html>

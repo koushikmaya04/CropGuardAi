@@ -1,0 +1,13 @@
+{
+  "name": "ai-crop-disease-frontend",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc --watch",
+    "dev": "npx live-server --port=3000 --open=index.html"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.2",
+    "live-server": "^1.2.2"
+  }
+}
